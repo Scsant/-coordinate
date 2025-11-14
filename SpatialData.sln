@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpatialData.Api", "SpatialData.Api\SpatialData.Api.csproj", "{CE123766-C0A8-4856-9031-BFFB7BD57052}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpatialData.Application", "SpatialData.Application\SpatialData.Application.csproj", "{27FF0426-E982-4DC6-8BA7-9BC73392CBF0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpatialData.Infrastructure", "SpatialData.Infrastructure\SpatialData.Infrastructure.csproj", "{6C3969DC-EBA6-42B7-8030-E85746AFEAF7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpatialData.Domain", "SpatialData.Domain\SpatialData.Domain.csproj", "{D902690D-B20A-454F-9436-ED145C77B7FF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpatialData.Contracts", "SpatialData.Contracts\SpatialData.Contracts.csproj", "{47CFCE7A-AAF0-41AE-9F9F-E07AC3F717AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE123766-C0A8-4856-9031-BFFB7BD57052}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE123766-C0A8-4856-9031-BFFB7BD57052}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE123766-C0A8-4856-9031-BFFB7BD57052}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE123766-C0A8-4856-9031-BFFB7BD57052}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27FF0426-E982-4DC6-8BA7-9BC73392CBF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27FF0426-E982-4DC6-8BA7-9BC73392CBF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27FF0426-E982-4DC6-8BA7-9BC73392CBF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27FF0426-E982-4DC6-8BA7-9BC73392CBF0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6C3969DC-EBA6-42B7-8030-E85746AFEAF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C3969DC-EBA6-42B7-8030-E85746AFEAF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C3969DC-EBA6-42B7-8030-E85746AFEAF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C3969DC-EBA6-42B7-8030-E85746AFEAF7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D902690D-B20A-454F-9436-ED145C77B7FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D902690D-B20A-454F-9436-ED145C77B7FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D902690D-B20A-454F-9436-ED145C77B7FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D902690D-B20A-454F-9436-ED145C77B7FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{47CFCE7A-AAF0-41AE-9F9F-E07AC3F717AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47CFCE7A-AAF0-41AE-9F9F-E07AC3F717AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47CFCE7A-AAF0-41AE-9F9F-E07AC3F717AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47CFCE7A-AAF0-41AE-9F9F-E07AC3F717AD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
